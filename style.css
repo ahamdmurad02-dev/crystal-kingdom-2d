@@ -1,0 +1,36 @@
+body {
+  background: #0f0f1a;
+  color: white;
+  text-align: center;
+  font-family: Arial;
+}
+
+#game {
+  display: grid;
+  grid-template-columns: repeat(5, 50px);
+  gap: 5px;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.tile {
+  width: 50px;
+  height: 50px;
+  background: #2dd4bf;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.wall {
+  background: #444;
+}
+
+.player {
+  background: #facc15;
+}
+
+.goal {
+  background: #22c55e;
+}
